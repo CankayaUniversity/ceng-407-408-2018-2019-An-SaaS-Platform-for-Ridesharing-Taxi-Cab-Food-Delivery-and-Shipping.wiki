@@ -8,8 +8,7 @@ Welcome to the An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shi
 
 * Onur Dündar Yaldır
 
-Website : 
-[Click here ](ridesharingplatform.wordpress.com)
+Website : [Click Here](ridesharingplatform.wordpress.com)
 ## Links
 
 * [Project Work Plan](https://drive.google.com/open?id=1988M0ePyAD1dvRC9144fvnSb6wNfpLVO)
