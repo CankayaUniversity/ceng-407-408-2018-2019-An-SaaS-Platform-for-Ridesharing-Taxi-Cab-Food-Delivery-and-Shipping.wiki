@@ -17,4 +17,4 @@ Website : [Click Here](https://ridesharingplatform.wordpress.com)
 
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Software-Requirements-Specification)
 
-[Software Design Document](Software Design Document)
+* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Software-Design-Document)
