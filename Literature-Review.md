@@ -1,7 +1,25 @@
+# An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shipping
+Onur Ata Sarıtaş (c1511049@student.cankaya.edu.tr)
+
+Ömer Alper Odaman (c1511042@student.cankaya.edu.tr)
+
+Onur Dündar Yaldır (c1411066@student.cankaya.edu.tr)
+
+## Table of Contents
+1. [Abstract](#abs)
+2. [Introduction](#intro)
+3. [Background](#back)
+4. [Related Literature](#lit)
+5. [Final Thoughts](#fin)
+6. [References](#ref)
+
+<a name="abs"/>
+
 ## Abstract
 With the widespread popularity of smartphones, several applications regarding commuting inside cities and  traveling has been introduced. In this paper, we have revieved several ideas regarding ridesharing applications, its effects on environment, how it’d work with recent vehicle routing algorithms, its ease of use with mobile and online payment systems and its reliability as an SaaS platform.
 KEY WORDS: Peer-to-peer ridesharing, software-as-a-service platform, mobile application development
 
+<a name="intro"/>
 
 ## Introduction
 Peer-to-peer ridesharing is a growing area of transportation that has gained popularity with the widespread usage of smartphones and online payment systems. After World War II, ridesharing idea started as “car-sharing clubs” in America, with government supports regarding work-place and regulations, alternative transportation and commuting methods surfaced. In early 1990’s these alternative methods such as ridesharing didn’t gain much popularity, caused by drivers’ and passengers’ communication problems, drivers’ unsafe driving habits, and issues regarding payment.
@@ -17,6 +35,7 @@ Recent technological advancements in IT fields made these issues irrelevant, sma
 
 
 
+<a name="back"/>
 
 ## Background
 Ridesharing typically involves carpooling, which is gathering several travellers into private automobile. Most automobiles can carry at least four passengers, however the rate of car occupancy continues to decline [1]. Most recent data for average number of passengers per car for the countries sampled in a research done by European Environment Agency in 2016 is approximately 1.45 passengers per vehicle [2]. There are many benefits in ridesharing since it reduces the amount of vehicles needed by travellers such as reduced energy consumption, greenhouse gas emissions, parking space needed and traffic congestion. According to a case study done by Fox Networks Group for The Rideshare Company, ridesharing has been used to avoid 1,770,585 vehicle trips, 18,254,291 lbs. of CO2 emissions and 924,184 gallons of gas ended up being saved [3]. The sheer magnitude of these numbers show that ridesharing is an activity that can be used as an efficient transportation alternative. 
@@ -31,7 +50,7 @@ Traffic congestion manifests itself in cities mostly during and after morning co
 
 
 
-
+<a name="lit"/>
 
 ## Related Literature
 The online delivery of software, sometimes called Software As A Service; is a software distribution model where the hosting and management of an application is handled by a third-party provider.  This distribution model removes the need for organizations to install and run applications on their own. Software As A Service (abv. SaaS) has become a common delivery model for many business applications, such as office software, management software, development software, accounting etc. The advantage for using third-party providers for these services, is reducing development times since there’s no reinventing the wheel, developers use already existing solutions to their problems and implement them into the project. This process creates more reliable products, troubleshooting bugs and errors is less troublesome compared to traditional development methods. 
@@ -46,12 +65,13 @@ The aim of feedback systems is to identify product holders, designers and develo
 
 
 
-
+<a name="fin"/>
 
 ## Final Thoughts
 Nowadays, the use of some software services has become popular in order to facilitate people's daily lives or to gain extra economic benefits. One of them, the ridesharing system, provides safe and more economical journeys without time constraints. Considering the problems of some of ridesharing schemes used in the 1990s, the modern-day versions of ridesharing has been developed from the ground up by using innovative technologies. However, there are some technologies that people hesitate to use, like mobile payment. However, after realizing the reliability of these technologies, there is no doubt that ridesharing  will become much more advanced than where it is now and that it will be used not only in developed countries but in many places around the world. One of the factors that make ridesharing safe is the evaluation of passengers and drivers with feedbacks and rating system. In this way, both drivers and passengers can make their choices by seeing the average score.
 
 
+<a name="ref"/>
 
 ## References
 
