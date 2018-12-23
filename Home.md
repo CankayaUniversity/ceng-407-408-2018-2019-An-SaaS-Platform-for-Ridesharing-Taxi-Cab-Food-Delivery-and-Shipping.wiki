@@ -2,16 +2,21 @@ Welcome to the An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shi
 
 ## Members
 
-* Onur Ata Sarıtaş
+* Onur Ata Sarıtaş (c1511049@student.cankaya.edu.tr)
 
-* Ömer Alper Odaman
+* Ömer Alper Odaman (c1511042@student.cankaya.edu.tr)
 
-* Onur Dündar Yaldır
+* Onur Dündar Yaldır (c1411066@student.cankaya.edu.tr)
 
-Website : [Click Here](https://ridesharingplatform.wordpress.com)
+## Advisor
+
+* Abdül Kadir Görür (agorur@cankaya.edu.tr)
+
 ## Links
 
 * [Project Work Plan](https://drive.google.com/open?id=1988M0ePyAD1dvRC9144fvnSb6wNfpLVO)
+
+* [Project Web Site](https://ridesharingplatform.wordpress.com)
 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Literature-Review)
 
