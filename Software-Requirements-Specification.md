@@ -10,9 +10,9 @@ Onur Dündar Yaldır (c1411066@student.cankaya.edu.tr)
 
 * Figure 1: Menu Use Case Diagram
 
-* Figure 2: Driver Use Case Diagram
+* Figure 2: Main Menu Use Case Diagram
 
-* Figure 3: Passenger Use Case Diagram
+* Figure 3: Driver Use Case Diagram
 
 #  1.0 Introduction
 ## 1.1 Purpose
@@ -91,6 +91,7 @@ This system will be a web application. So that it can be used every browser. Onl
 
 * Log out : User must log out after no need to use this application.
 
+![Figure 1: Menu Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/menu_usecase_diagram.png)
 
 **4.1.1.2  Flow Description**
 
@@ -134,10 +135,6 @@ This system will be a web application. So that it can be used every browser. Onl
 * Accept Drive
 
 
-Diagram of Main Menu
-
-
-
 **4.1.2.1 Description**
 		
 * **Edit Profile:** Both passengers and drivers should be able to edit their profile.
@@ -150,16 +147,17 @@ Diagram of Main Menu
 
 * **Accept Drive:** Only confirmed drivers can accept drives.
 
-	
+![Figure 2: Main Menu Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/passenger_usecase_diagram.png)
+
 ### 4.1.2.2 Flow Description
 
 **4.1.2.2.1 Passenger Side**
 
 **1. My wallet**
 
-1.1. Passenger goes the My wallet section and add money first._
+1.1. Passenger goes the My wallet section and add money first.
 
-1.1.1. If there is an error. Message is displayed._
+1.1.1. If there is an error. Message is displayed.
 
 **2. Edit Profile**
 
@@ -208,6 +206,73 @@ Diagram of Main Menu
 3.1. Driver goes my wallet section and check money.
 
 3.1.1. If there is an error. Message is displayed.
+
+### 4.1.3 Driver Menu
+
+* Preferences
+
+* Service Preferences
+
+* Drive History
+
+* Give Feedback
+
+* Current Travel
+
+* Notifications
+
+
+**4.1.3.1 Description**
+
+**Preferences:** Drivers can be able to select in this screen, which services they will provide.
+
+**Drive History:** Drivers can be able to list old drives from this screen and give feedback
+
+**Current Travel:** Drivers can be able to access information about current travel like map, billing, navigation etc
+
+**Notifications:** Drivers can be able to access old and new notifications like calling from any passenger, feedback notifications etc…
+
+![Figure 3: Driver Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/driver_use_case_diagram.png)
+
+**4.1.3.2 Flow Description**
+
+**1. Preferences**
+
+##### 1.1. Service Preferences
+
+1.1.1. Set which services will be provide
+
+1.1.1.1. If there is an error, message is displayed.
+
+##### 1.2. Set Service Radius
+
+1.2.1. If there is an error, message is displayed.
+
+**2. Notifications**
+
+2.1. Check notifications regularly for if new passenger.
+
+2.1.1. If there is an error, message is displayed.
+
+2.2. Accept Passenger. 
+
+2.2.1. If there is an error, message is displayed.
+
+**3. Current Travel**
+
+3.1. Get the passenger,food or goods to transport.
+
+3.1.1. If there is an error, message is displayed.
+
+**4. Drive History**
+
+4.1. List drives historically and get the information about.
+
+4.1.1. If there is an error, message is displayed.
+
+4.2. If feedbacks are missing, give feedback.
+
+4.2.1. If there is an error, message is displayed.
 		
 ## 4.2 Performance Requirements
 
