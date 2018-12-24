@@ -1,21 +1,61 @@
-# Software Design Document 
+# An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shipping
+Onur Ata Sarıtaş (c1511049@student.cankaya.edu.tr)
 
-## Riders on the Storm: An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shipping 
+Ömer Alper Odaman (c1511042@student.cankaya.edu.tr)
 
-Onur Ata Sarıtaş
+Onur Dündar Yaldır (c1411066@student.cankaya.edu.tr)
 
-Ömer Alper Odaman
+## Table of Contents
 
-Onur Dündar Yaldır
+1. [Introduction](#intro)
+
+1.1 [Purpose](#purp)
+
+1.2 [Scope of this Project](#scope)
+
+1.3 [Glossary](#glos)
+
+1.4 [Motivation](#mot)
+
+<a name="intro"/>
 
 ## 1. Introduction
+
+<a name="purp"/>
+
+
 ### 1.1. Purpose
 The purpose of this document is to describe the implementation of the “Riders on the Storm: An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shipping” application described in the Project Proposal Document. The application is designed to be used in ridesharing, food delivery, shipping and taxi cab activities.
+
+<a name="scope"/>
            
-### 1.2. Scope
-This document describes the implementation details of the Riders on the Storm application. The application will consist of 2 major parts. First part will be the application interface for mobile devices, this interface will consist of two parts, one for passengers, one for drivers. Second part is the server API for these interfaces mentionated above to communicate and coupling.
+### 1.2. Scope of this Project
+This document describes the implementation details of the Riders on the Storm application. The application will consist of 2 major parts. First part will be the application interface for mobile devices, this interface will consist of two parts, one for passengers, one for drivers. Second part is the server API for these interfaces mentionated above to communicate and coupling. This diagram also consists of Flow Chart Diagram, Class Diagram and Use Case Diagrams. Every figure serves the purpose of explaining design details.
+
+<a name="glos"/>
 	
-### 1.3. Definitions, Acronyms, Abbreviations
+### 1.3. Glossary
+
+| Terms  | Definitions |
+| ------------- | ------------- |
+| API  | A set of subroutine definitions, communication protocols, and tools for building software. [1]  |
+| SaaS (Software-as-a-Service) Platform  | A software distribution model in which a third-party provider hosts applications and makes them available to customers over the Internet. [2]  |
+| Peer-to-peer Ridesharing  | A service that arranges one-time shared rides on very short notice. [3]  |
+| Mobile Application  | A computer program or software application designed to run on a mobile device such as a phone/tablet or watch. [4]  |
+| React Framework  | A JavaScript library for building user interfaces.  |
+| React Native  | A framework for building native apps using React Framework.  |
+
+<a name="mot"/>
+
+### 1.4 Motivation
+
+As discussed in Literature Review, ridesharing is a growing area of transportation that has gained popularity with the widespread usage of smartphones and online payment systems. Several companies has made use of this vacancy in transportation methods. These applications removes communication issues between drivers’ and passengers’, using cutting-edge algorithms for vehicle routing and passenger stops they provide optimized routes and solves disputes with their feedback systems and mobile payment options.
+ 
+<!---
+buraya bizim uygulamanın avantajları listelenecek yıldızlı şekilde
+-->
+
+
 
 ## 3. Passenger Interface
 
