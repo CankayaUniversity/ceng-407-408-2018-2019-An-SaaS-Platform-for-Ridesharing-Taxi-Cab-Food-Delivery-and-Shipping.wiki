@@ -17,6 +17,8 @@ Onur Dündar Yaldır (c1411066@student.cankaya.edu.tr)
 
 1.4 [Motivation](#mot)
 
+4. [References](#ref)
+
 <a name="intro"/>
 
 ## 1. Introduction
@@ -357,3 +359,10 @@ Operations:
 			2- The hyperliks show orderly
 
 		
+<a name="ref"/>
+
+## 4. References
+* [1]: Clarke, Steven (2004)."Measuring API Usability". Dr. Dobb's. Retrieved 29 July 2016. 
+* [2]: What is Software-As-A-Service? Accessed At: https://searchcloudcomputing.techtarget.com/definition/Software-as-a-Service [Retrieved 11 December 2018]
+* [3] Amey, A., J. Attanucci, and R. Mishalani. "'Real-Time' Ridesharing – The Opportunities and Challenges of Utilizing Mobile Phone Technology to Improve Rideshare Services." TRB Annual Meeting, 2011. Accessed At: http://ridesharechoices.scripts.mit.edu/home/wp-content/papers/Aamey_11.4161_TRB2011_RealTimeRides_Ver1.pdf [Retrieved 11 December 2018]
+* [4] Ludwig, Sean. December 5, 2012. Accessed At: https://venturebeat.com/2012/12/05/mobile-app-usage-tv-web-2012/, study: "Mobile app usage grows 35%, TV & web not so much"
