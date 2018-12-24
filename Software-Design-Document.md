@@ -17,6 +17,14 @@ Onur Dündar Yaldır (c1411066@student.cankaya.edu.tr)
 
 1.4 [Motivation](#mot)
 
+2. [Architecture Design](#)
+
+2.1 [Class Diagram](#)
+
+2.2 [Architecture Design of Mobile Application](#)
+
+3. [Use Case Realizations](#)
+
 4. [References](#ref)
 
 <a name="intro"/>
