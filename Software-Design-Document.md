@@ -1,3 +1,9 @@
+<!---
+2.3 Interface for Drivers ve 2.1 Class Diagram için Description yazılacak
+
+1.4 Motivation için projenin avantajları yazılacak.
+-->
+
 # An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shipping
 Onur Ata Sarıtaş (c1511049@student.cankaya.edu.tr)
 
@@ -17,17 +23,37 @@ Onur Dündar Yaldır (c1411066@student.cankaya.edu.tr)
 
 1.4 [Motivation](#mot)
 
-2. [Architecture Design](#)
+2. [Architecture Design](#arch)
 
-2.1 [Class Diagram](#)
+2.1 [Class Diagram](#class)
 
-2.2 [Architecture Design of Mobile Application](#)
+2.2 [Interface for Passengers](#pass)
 
-3. [Use Case Realizations](#)
+2.3 [Interface for Drivers](#driv)
+
+2.4 [Activity Diagram](#act)
+
+3. [Use Case Realizations](#use)
+
+3.1 [Components of Mobile Application](#comp)
+
+3.1.1 [GUI Design](#gui)
+
+3.1.2 [Client Design](#clt)
+
+3.1.3 [System API Design](#api)
 
 4. [References](#ref)
 
 <a name="intro"/>
+
+## List of Figures
+
+Figure 1: Main Page Interface for Passenger
+Figure 2: Class Diagram
+Figure 3: Main Interface Flowchart for Drivers
+Figure 4: Activity Diagram for the Application
+Figure 5: Use Case Realizations of the System
 
 ## 1. Introduction
 
@@ -65,307 +91,79 @@ As discussed in Literature Review, ridesharing is a growing area of transportati
 buraya bizim uygulamanın avantajları listelenecek yıldızlı şekilde
 -->
 
+<a name="arch"/>
 
+## 2. Architecture Design
 
-## 3. Passenger Interface
+<a name="class"/>
 
-### 3.1 Main Page
-Name: Main Page
-Type: Mobile App
-Description : This main page is the logged in passenger’s home page. There is a local map, a button and there are two hyperlinks in this page. One of the hyperlinks connects menu page which has four hyperlinks and personal average feedback score which is given by drivers. First hyperlink brings passenger’s past travels. Second hyperling connects to the help page. Third hyperlinks connects to passenger’s payment page. And the last hyperlink brings the settings page. The second hyperlink of main page connects to WHERE page. This page has one label  and one hyperlink. The label brings other saved addresses. The hyperlink is to redirect client side and passenger select a location from local map.  In the client side if passenger slip the local map a button comes up. This button shows the passeger’s current location. 
-Operations:
-		Name: currentLocation()
-		Argument: None
-		Returns: Current latitude’s and longitude’s value
-		Pre-condition: Loggedd in to the mobile app and turn on the GPS on smart device
-		Post-condition: Shows the current location in local map
-		Flow of Event: 
-			1- The Passenger touch the location button
-			2- The relationship between system and google api has been provided
-			3- Received longitude and latitude data displayed on local map
+### 2.1 Class Diagram
 
-		Name: menu()
-		Argument: None
-		Returns: Hyperlinks
-		Flow of Event:
-			1- The Passenger touch the label
-			2- Hyperlinks appears orderly.
+![Figure 2: Class Diagram for Application](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Class%20Diagram.png)
 
-		Name: Where()
-		Argument: Passenger’s current location
-		Returns: Hyperlinks
-		Pre-condition: Turn on GPS on smart device
-		Flow of Event: 
-			1- The Passenger touch the Label
-			2- Data Lists appears orderly
+<a name="pass"/>
 
+### 2.2 Interface for Passengers
 
+**Description:** This main page is the logged in passenger’s home page. There is a local map, a button and there are two hyperlinks in this page. One of the hyperlinks connects menu page which has four hyperlinks and personal average feedback score which is given by drivers. First hyperlink brings passenger’s past travels. Second hyperlink connects to the help page. Third hyperlinks connects to passenger’s payment page. And the last hyperlink brings the settings page. The second hyperlink of main page connects to WHERE page. This page has one label  and one hyperlink. The label brings other saved addresses. The hyperlink is to redirect client side and passenger select a location from local map.  In the client side if passenger slip the local map a button comes up. This button shows the passenger’s current location. 
 
 
 
+![Figure 1: Main Interface Flowchart for Passenger](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Passenger%20Flowchart.png)
 
-### 3.1.1 Menu Page
+<a name="driv"/>
 
-Name: Menu
-Type: Mobile App
-Description: This page has a four hyperlinks and shows average feedback score which is given by drivers. First hyperlink connects to the passenger’s past travels.
-Second hyperlinks connects to help page. Third hyperlinks connects to passenger’s payment options. The last hyperlink connects to options page.
-Operations:
-		Name: travels()
-		Argument: None
-		Returns: None
-		Flow of Event: 
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Your Travel page
-		Name: help()
-		Argument: None
-		Returns: None
-		Flow of Event:
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Help page
-		Name: paymentOptions()
-		Argument: None
-		Returns: None
-		Flow of Event:
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Payment page
-		Name: personalOptions()
-		Argument: None
-		Return: None
-		Flow of Event:
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Settings page
+### 2.3 Interface for Drivers
 
+Description: 
 
 
 
+![Figure 3: Main Interface Flowchart for Drivers](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Driver%20Flowchart.png)
 
+<a name="act"/>
 
+### 2.4 Activity Diagram
 
+Activity Diagram describes the dynamic aspects of the system. First, Users should register to the system, giving their personal information. There are two options for registering, they can be drivers or passengers. After passenger is selected, the system should check the passenger information validity, if they are signed up before or not. After driver is selected, the system requires National Identification Number to check for traffic tickets for drinking and driving. After the security check the system pulls up the Main Interface respectively.
 
+In Main Interface, Drivers should specify their preferences for their requested service types and service radius. The system pushes the driver to a queue and the driver is ready to go.
 
+In Passenger side, Users picks their service type and arrive locations. After the system validates the arrive location for errors, the System matches drivers and passengers for the current process. Checks if the match is blacklisted, if not, match occurs.
 
-### 3.1.1.1 Your Travels Page
+After the transaction happens, the system takes feedback from both parties, and decide to blacklist the match or not. 
 
-Name: Your Travels
-Type: Mobile App
-Description: This page has two hyperlink. First one connects to Past Travel Page. The second one connects to Oncoming Travel Page.
-Operations:
-		Name: pastTravels()
-		Argument: None
-		Return: None
-		Flow of Event: 
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Past Travel Page
+![Figure 4: Activity Diagram for the Application](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Activity%20Diagram.png)
 
-		Name: oncomingTravels()
-		Argument: None
-		Return: None
-		Flow of Event: 
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Oncoming Travel page
+<a name="use"/>
 
-### 3.1.1.2 Past Travels Page
+## 3. Use Case Realizations
 
-Name: Past Travels
-Type: Mobile App
-Description: This page shows Passenger’s past travels as a button orderly. If passenger touch them page brings the detail of travels
-Operations:
-		Name: detail()
-		Argument: Takes ID of travel
-		Returns: Travels detail as a JSON packet form.
-		Flow of Event: 
-			1- The Passenger touchs button
-			2- The system connects to database
-			3- Shows the detail of travels.
+![Figure 5: Use Case Realizations of the System](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Use%20Case%20Realizations.png)
 
+<a name="comp"/>
 
+### 3.1 Components of Mobile Application
 
+In the above Figure, the components of the application is demonstrated. The system consist of three major components, GUI Design, Client Design and System API Design. 
 
+<a name="gui"/>
 
+#### 3.1.1 GUI Design
 
+The GUI Design focuses on making an interface with a focus on looks. It provides an interaction between the user and application. It is composed of Register/Login Menu, Interfaces for botw Passengers and Drivers, Feedback Menu, Travel Menu and Payment Menu. The User will start the application in Register/Login Menu, and continue onwards to the Main interfaces, and after transactions, Travel, Feedback and Payment Menus.
 
+<a name="clt"/>
 
+#### 3.1.2 Client Design
 
+The Client Design comprises of Communication and Payment methods. The Application should be able to communicate with the system's API, to handle location, match and feedback methods. Payment methods can be handled by third parties such as PayPal or Google Wallet.
 
+<a name="api"/>
 
-### 3.1.1.3 Oncoming Travels Page
+#### 3.1.3 System API Design
 
-Name: Oncoming Travels
-Type: Mobile App
-Description: If the passenger order a travel from system system connects to nearest drivers and shows to passenger. And if user accept the travel system takes the ID of driver and takes him/her current location continuously. And shows to passenger.
-Operations:
-		Name: driverLocation()
-		Argument: Takes current location informations of passenger and nearest Drivers ID
-		Returns: Drivers current location informations 
-		Flow of Event: 
-			1- The Passenger touchs button
-			2- The system connects google api
-			3- Shows the current location informations of drivers continuously
-
-### 3.1.1.2 Help Page
-
-Name: Help
-Type: Mobile App
-Description: This page has two hyperlink. First one connects to App Using Guide Page. The second one connects to Registration Page.
-Operations:
-		Name: guide()
-		Argument: None
-		Return: None
-		Flow of Event: 
-			1- The Passenger touchs hyperlinks
-			2- The system connects to App Using Guide Page
-		Name: registration()
-		Argument: None
-		Return: None
-		Flow of Event: 
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Registration Page
-
-
-
-
-
-
-
-3.1.1.2.1 App Using Guide Page
-
-Name:  App Using Guide
-Type: Mobile App
-Description: This page shows information about system and how to use mobile app. Page shows the information about how to take a trip, how to cancel trip, if trip will cancelled passenger give any payment or dont etc.
-
-3.1.1.2.2 Registration Page
-
-Name:  Registration
-Type: Mobile App
-Description: This page shows information about how to register as a passenge and driver.
-
-3.1.1.3 Payment Page
-
-Name: Payment
-Type: Mobile App
-Description: This page has one hyperlink. This hyperlink connects to Add Payment Options page
-Operations:
-		Name: paymentOptions()
-		Argument: None
-		Return: None
-		Flow of Event: 
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Add Payment Options Page
-
-3.1.1.3.1 Add Payment Options Page
-
-Name:  Add Payment Options 
-Type: Mobile App
-Description: This page has one hyperlink. This hyperlink connects to Add Credit or Bank Card page
-Operations:
-		Name: addingCard()
-		Argument: None
-		Return: None
-		Flow of Event: 
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Add Credit or Bank Card Page
-
-
-
-
-
-
-
-
-
-
-
-3.1.1.3.1.1 Add Credit or Bank Card Page
-
-Name:  Add Credit or Bank Card 
-Type: Mobile App
-Description: This page has one button. Also this page takes passenger’s bank or credit card information and saves to database. 
-Operations:
-		Name: adding()
-		Argument: Information about passenger’s credit or bank card
-		Returns: none
-		Flow of Event: 
-			1- The Passenger gives his/her card informations.
-			2- the passenger touch the button.
-			3- The system connects to database and saves passenger’s card information
-
-
-3.1.1.4 Settings Page
-
-Name: Settings
-Type: Mobile App
-Description: This page has one hyperlink and one button. The  hyperlink connects to Address Saving Page. The button logout the passenger profile.
-Operations:
-		Name: addAddress()
-		Argument: None
-		Return: None
-		Flow of Event: 
-			1- The Passenger touchs hyperlinks
-			2- The system connects to Address Saving Page
-
-		Name: logOut()
-		Argument: None
-		Returns: None
-		Flow of Event: 
-			1- The Passenger touchs button
-			2- The system logout the passenger.
-
-
-
-
-
-
-
-
-
-
-3.1.1.4.1 Address Saving Page
-
-Name:  Address Saving
-Type: Mobile App
-Description: This page has one buttons. This button saving addresses which is given by passenger to database.
-Operations:
-		Name: addingAddress()
-		Argument: Address information
-		Returns: none
-		Flow of Event: 
-			1- The Passenger write address’ information
-			2- The Passenger touchs th button
-			3- The system connects to database and saving address’  information
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3.1.2 Where Page
-
-Name: Where
-Type: Mobile App
-Description: This Page has one label and one hyperlink. The label brings other saved addresses. The hyperlink is to redirect client side and passenger select a location from local map.
-Operations:
-		Name: selectAdress()
-		Argument: 
-		Returns: Hyperlinks
-		Flow of Event: 
-			1- The Passenger touchs the label
-			2- The hyperliks show orderly
-
+The System API Design is the core of the application. The system will handle all location and matchmaking systems, feedbacks and payment regulations. Also the system should handle the Users information in a database. 
 		
 <a name="ref"/>
 
