@@ -115,9 +115,7 @@ buraya bizim uygulamanın avantajları listelenecek yıldızlı şekilde
 
 ### 2.3 Interface for Drivers
 
-Description: 
-
-
+**Description:** This main page is logged in driver’s home page. There are 4 hyperlinks for notifications for new passengers to accept and feedback notifications, a preferences hyperlink redirects a 2 new hyperlinks that redirects service preferences and set service status.Other hyperlinks in mainpage are drive history which is list old drives chronological and Current Travel hyperlink shows information about live travel session.
 
 ![Figure 3: Main Interface Flowchart for Drivers](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Driver%20Flowchart.png)
 
