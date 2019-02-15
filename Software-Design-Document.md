@@ -99,7 +99,7 @@ buraya bizim uygulamanın avantajları listelenecek yıldızlı şekilde
 
 ### 2.1 Class Diagram
 
-![Figure 2: Class Diagram for Application](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Class%20Diagram.png)
+![Figure 2: Class Diagram for Application](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Documentation/Class%20Diagram.png)
 
 <a name="pass"/>
 
@@ -109,7 +109,7 @@ buraya bizim uygulamanın avantajları listelenecek yıldızlı şekilde
 
 
 
-![Figure 1: Main Interface Flowchart for Passenger](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Passenger%20Flowchart.png)
+![Figure 1: Main Interface Flowchart for Passenger](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Documentation/Passenger%20Flowchart.png)
 
 <a name="driv"/>
 
@@ -117,7 +117,7 @@ buraya bizim uygulamanın avantajları listelenecek yıldızlı şekilde
 
 **Description:** This main page is logged in driver’s home page. There are 4 hyperlinks for notifications for new passengers to accept and feedback notifications, a preferences hyperlink redirects a 2 new hyperlinks that redirects service preferences and set service status.Other hyperlinks in mainpage are drive history which is list old drives chronological and Current Travel hyperlink shows information about live travel session.
 
-![Figure 3: Main Interface Flowchart for Drivers](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Driver%20Flowchart.png)
+![Figure 3: Main Interface Flowchart for Drivers](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Documentation/Driver%20Flowchart.png)
 
 <a name="act"/>
 
@@ -131,13 +131,13 @@ In Passenger side, Users picks their service type and arrive locations. After th
 
 After the transaction happens, the system takes feedback from both parties, and decide to blacklist the match or not. 
 
-![Figure 4: Activity Diagram for the Application](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Activity%20Diagram.png)
+![Figure 4: Activity Diagram for the Application](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Documentation/Activity%20Diagram.png)
 
 <a name="use"/>
 
 ## 3. Use Case Realizations
 
-![Figure 5: Use Case Realizations of the System](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Use%20Case%20Realizations.png)
+![Figure 5: Use Case Realizations of the System](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Documentation/Use%20Case%20Realizations.png)
 
 <a name="comp"/>
 
