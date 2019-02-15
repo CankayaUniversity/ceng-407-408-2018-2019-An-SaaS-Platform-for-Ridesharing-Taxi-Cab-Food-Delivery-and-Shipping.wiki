@@ -136,7 +136,7 @@ This system will be a web application. So that it can be used every browser. Onl
 
 * Log out : User must log out after no need to use this application.
 
-![Figure 1: Menu Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/menu_usecase_diagram.png)
+![Figure 1: Menu Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Documentation/menu_usecase_diagram.png)
 
 **4.1.1.2  Flow Description**
 
@@ -192,7 +192,7 @@ This system will be a web application. So that it can be used every browser. Onl
 
 * **Accept Drive:** Only confirmed drivers can accept drives.
 
-![Figure 2: Main Menu Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/passenger_usecase_diagram.png)
+![Figure 2: Main Menu Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Documentation/passenger_usecase_diagram.png)
 
 ### 4.1.2.2 Flow Description
 
@@ -277,7 +277,7 @@ This system will be a web application. So that it can be used every browser. Onl
 
 **Notifications:** Drivers can be able to access old and new notifications like calling from any passenger, feedback notifications etc…
 
-![Figure 3: Driver Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/driver_use_case_diagram.png)
+![Figure 3: Driver Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/Documentation/driver_use_case_diagram.png)
 
 **4.1.3.2 Flow Description**
 
