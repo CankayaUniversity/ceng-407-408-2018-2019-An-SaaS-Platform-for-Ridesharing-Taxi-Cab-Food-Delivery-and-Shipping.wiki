@@ -18,7 +18,7 @@ Welcome to the An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shi
 
 * [Project Work Plan](https://drive.google.com/open?id=1988M0ePyAD1dvRC9144fvnSb6wNfpLVO)
 
-* [Project Web Site](https://ridesharingplatform.wordpress.com)
+* [Project Web Site](https://onuratasaritas.github.io/ridersonthestorm/)
 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Literature-Review)
 
