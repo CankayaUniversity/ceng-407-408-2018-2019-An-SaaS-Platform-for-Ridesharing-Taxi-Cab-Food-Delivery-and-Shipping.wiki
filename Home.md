@@ -2,7 +2,7 @@ Welcome to the An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shi
 
 ## Members
 
-* Onur Ata Sarıtaş (c1511049@student.cankaya.edu.tr)
+* Onur Ata Sarıtaş (onuratasaritas@gmail.com)
 
 * Ömer Alper Odaman (c1511042@student.cankaya.edu.tr)
 
@@ -25,3 +25,5 @@ Welcome to the An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shi
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Software-Requirements-Specification)
 
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Software-Design-Document)
+
+* [Installation Guide](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Installation-Guide)
