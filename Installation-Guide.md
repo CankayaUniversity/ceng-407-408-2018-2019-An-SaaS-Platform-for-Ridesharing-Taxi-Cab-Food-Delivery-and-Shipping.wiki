@@ -85,7 +85,11 @@ Source files for the server resides in /master/src folder.
 
 * A browser page will open up. In the page, look for the following section:
 
-* Build the web application for your respective platform using the on-screen options, or run:
+* Build the web application for your respective platform using the on-screen options,
+
+![Figure 1: expo-cli Build Screen](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/docs/expo-cli-build.png)
+
+ or run:
 * `expo build:ios` or `expo build:android`
 
 ## Install Prebuilt Binary files
