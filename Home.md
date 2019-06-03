@@ -27,3 +27,5 @@ Welcome to the An SaaS Platform for Ridesharing, Taxi Cab, Food Delivery and Shi
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Software-Design-Document)
 
 * [Installation Guide](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/Installation-Guide)
+
+* [User Manual](https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/wiki/User-Manual)
