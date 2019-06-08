@@ -27,18 +27,37 @@ The platform consists of two main parts, a server to manage transactions and mat
 
 ### Register
 
+<img src="https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/docs/app-register-page.png" width="200">
+
+In Register Screen, users are expected to fill in the required information for their accounts, the fields are listed below, and can be seen in the figure. After the registration process, users are logged in directly.
+
+| Fields  | Definitions |
+| ------------- | ------------- |
+| Name  | User's real name  |
+| Surname  | User's real surname  |
+| Email  | User's preferred email to contact  |
+| Password  | User's password for identification |
+| City  | User's city for service preference  |
+| Phone  | User's phone |
+
+
 ### Login
 
-### Passenger Interface
+<img src="https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/docs/app-login-page.png" width="200">
 
-_Preferences_
+In Login screen, existing users can log in to the system and start using the platform. Email and password are expected from user.
 
-_Ride Screen_
+### User Main Interface
 
-### Driver Interface
+After logging in, the users are presented with the below permission request, the current location is needed for the application to run, so the permission must be granted before continue or the application will be unstable.
 
-_Preferences_
+<img src="https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/docs/app-permissions-page.png" width="200">
 
-_Ride Screen_
+Main interface of the program is as follows. The users have a settings bar at the bottom of the screen, for different pages and requests. For the ride requests and ridesharing activities, the user must enter the destination location in the text bar in the upper middle of the screen.
 
-### Settings for Users
+<img src="https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/docs/app-main-interface-page.png" width="200">
+
+
+After the location search, the user is presented with a number of choices between his/her previous destinations, and the intended location. The destination screen is as follows:
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-An-SaaS-Platform-for-Ridesharing-Taxi-Cab-Food-Delivery-and-Shipping/blob/master/docs/app-destination.page.png" width="200">
